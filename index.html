@@ -7,6 +7,7 @@
     <title>Roger Pizza Web</title>
     <link rel="stylesheet" href="CSS3/Estilos.css">
     <link rel="stylesheet" href="CSS3/Responsive.css">
+    <link rel="stylesheet" href="CSS3/Parte-Ubicacion.css">
 </head>
 
 <body>
@@ -28,15 +29,15 @@
                 <li><a href="index.html"> Inicio</a></li>
                 <li><a href="#productos"> Productos</a></li>
                 <li><a href="#nosotros">Nosotros</a></li>
-                <li><a href="pages/ubicacion.html">Ubicación</a></li>
+                <li><a href="#ubicacion">Ubicación</a></li>
             </ul>
         </nav>
 
-        <img src="images/logo-roger-pizzas.png " alt="" class="logo">
+        <img src="images/logo-roger-pizzas.png " alt="imagen-logo" class="logo">
     </div>
     <!-- ----------------------------------------------------------------------------------------------------------------------- -->
 
-    <header class="header" id="i">
+    <header class="header">
 
         <div class="header-content container">
 
@@ -61,10 +62,10 @@
 
     </header>
 
+    <!-- ----------------------------------------------------------------------------------------------------------------------- -->
 
     <main>
 
-        <!-- ----------------------------------------------------------------------------------------------------------------------- -->
         <section class="info-container container">
             <div class="info-img">
                 <img src="images/breakfast.png" alt="">
@@ -79,7 +80,8 @@
 
         <!-- ----------------------------------------------------------------------------------------------------------------------- -->
 
-        <section class="nosotros-container container" id="nosotros">
+
+ <section class="nosotros-container container" id="nosotros">
             <article class="nosotros-content">
                 <div class="nosotros-txt">
                     <h1>Roger Pizzas</h1>
@@ -87,9 +89,11 @@
                         ambiente cercano.
                     </p>
                 </div>
-                <img src="images/Nosotros.jpg" class="nosotros-img" alt="roger pizza nosotros">
+                <img src="../images/clientes .jpeg" class="nosotros-img" alt="roger pizza nosotros">
             </article>
 
+ <div class="linea-separadora"></div>         
+            
             <div class="nosotros-info">
 
                 <article>
@@ -103,11 +107,11 @@
 
                 <article>
                     <h2>Nuestra Historia</h2>
+                    <img src="../images/Fundadores.jpeg" alt="" class="Historia-img">
                     <p>
-                        Comenzamos como un emprendimiento donde vendíamos pizzas hechas en un horno artesanal
-                        con el único fin de recolectar fondos para nuestra iglesia local. Con el tiempo nos ganamos el
-                        cariño de la comunidad y los clientes siguieron pidiendo nuestras pizzas, lo que nos impulsó
-                        a dar el paso y convertir aquel emprendimiento en el negocio que hoy compartimos con ustedes.
+                        Empezamos vendiendo pizzas artesanales para recaudar fondos para nuestra iglesia local,
+                        pero la gran aceptación y el apoyo de la comunidad nos impulsaron a convertir
+                         esa iniciativa en el negocio formal que somos hoy.
                     </p>
                 </article>
 
@@ -124,6 +128,8 @@
 
         <!-- ----------------------------------------------------------------------------------------------------------------------- -->
 
+ <div class="linea-separadora"></div>
+
         <section class="productos container" id="productos">
             <h2>Nuestras Pizzas</h2>
 
@@ -135,7 +141,8 @@
                     </div>
                     <div class="productos-txt">
                         <h3>Pizza Cuatro Contornos</h3>
-                        <p class="precio">Redonda, con jamón, maíz, pimentón y peperoni</p>
+                        <p>Redonda, con jamón, maíz, pimentón y peperoni</p>
+                        <span class="precio">16$</span>
                     </div>
                 </div>
 
@@ -145,17 +152,8 @@
                     </div>
                     <div class="productos-txt">
                         <h3>Pizza Margarita</h3>
-                        <p class="precio">Redonda, con jamón, maíz, y pimentón</p>
-                    </div>
-                </div>
-
-                <div class="Box">
-                    <div class="productos-img">
-                        <img src="images/Pizza3.jpg" alt="">
-                    </div>
-                    <div class="productos-txt">
-                        <h3>Pizza Margarita familiar</h3>
-                        <p class="precio">Redonda, gratinada con queso, jamón, maíz, y pimentón</p>
+                        <p>Redonda, con jamón, maíz, y pimentón</p>
+                        <span class="precio">8.5$</span>
                     </div>
                 </div>
 
@@ -163,10 +161,21 @@
                     <div class="productos-img">
                         <img src="images/Pizza4.jpg" alt="">
                     </div>
-
                     <div class="productos-txt">
-                        <h3>Pizza Margarita Mediana</h3>
-                        <p class="precio">Rendonda, con un dorado suave, queso, jamón, maíz y pimentón</p>
+                        <h3>Pizza Margarita familiar</h3>
+                        <p>Redonda, gratinada con queso, jamón, maíz, y pimentón</p>
+                        <span class="precio">11$</span>
+                    </div>
+                </div>
+
+                <div class="Box">
+                    <div class="productos-img">
+                        <img src="images/Pizza3.jpeg" alt="">
+                    </div>
+                    <div class="productos-txt">
+                        <h3>Pizza Familiar Especial</h3>
+                        <p>Redonda, con un dorado suave, queso, jamón, maíz y pimentón</p>
+                        <span class="precio">13$</span>
                     </div>
                 </div>
 
@@ -176,7 +185,8 @@
                     </div>
                     <div class="productos-txt">
                         <h3>Pizza Gigante Especial</h3>
-                        <p class="precio">Rectangular, con jamón, maíz, pimentón y peperoni</p>
+                        <p>Rectangular, con jamón, maíz, pimentón y peperoni</p>
+                        <span class="precio">18$</span>
                     </div>
                 </div>
 
@@ -186,7 +196,8 @@
                     </div>
                     <div class="productos-txt">
                         <h3>Pizza Gigante Margarita</h3>
-                        <p class="precio">Rectangular, con queso, jamón, maíz y pimentón</p>
+                        <p>Rectangular, con queso, jamón, maíz y pimentón</p>
+                        <span class="precio">16$</span>
                     </div>
                 </div>
 
@@ -196,7 +207,8 @@
                     </div>
                     <div class="productos-txt">
                         <h3>Pizza Cuatro Contornos</h3>
-                        <p class="precio">Redonda, con jamón, maíz, pimentón y aceitunas negras</p>
+                        <p>Redonda, con jamón, maíz, pimentón y aceitunas negras</p>
+                        <span class="precio">20$</span>
                     </div>
                 </div>
 
@@ -206,37 +218,60 @@
                     </div>
                     <div class="productos-txt">
                         <h3>Pizza Especial Tocineta</h3>
-                        <p class="precio">Redonda, con jamón, maíz, pimentón y tiras de tocineta</p>
+                        <p>Redonda, con jamón, maíz, pimentón y tiras de tocineta</p>
+                        <span class="precio">18$</span>
                     </div>
                 </div>
 
+
+                
             </div>
         </section>
 
     </main>
 
+ <div class="linea-separadora"></div>
+
     <!-- ----------------------------------------------------------------------------------------------------------------------- -->
 
-    <!-- <section class="imagen-menu container">
+     <section class="ubicacion" id="ubicacion">
+            <div class="ubicacion-txt">
+                <h2>Visítanos en nuestro local</h2>
+                <p>Ven a compartir una buena pizza en el mejor ambiente.</p>
+            </div>
+        </section>
 
-    <div class="menu-txt">
-        <h2>Nuestro Menú</h2>
-        <p>Desde opciones individuales hasta nuestra pizza gigante para compartir a lo grande.
-         Elige tu favorita y acompáñala con bebidas frías o una deliciosa barquilla.</p>
-    </div>
+ <div class="linea-separadora"></div>
+        
+        <section class="direccion">
+            <div class="direccion-info">
+                <div class="direccion-img">
+                    <img src="../images/ubicación.png" alt="">
+                </div>
+                <div class="direccion-txt">
+                    <h2>Dirección</h2>
+                    <p>Pavía, Kilometro Nro 10 en la Avenida Ali Primera,
+                        <br> frente al Modulo Policial
+                    </p>
+                </div>
+            </div>
+            <div class="direccion-maps">
 
-    <div class="menu-img">
-        <img src="images/menu-de-pizzas.jpg" alt="">
-    </div>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3927.97200853594!2d-69.43810752496749!3d10.101376890009442!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTDCsDA2JzA1LjAiTiA2OcKwMjYnMDcuOSJX!5e0!3m2!1ses!2sve!4v1795556520611!5m2!1ses!2sve"
+                    allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
-</section> -->
+                <a class="boton-maps" href="https://maps.app.goo.gl/wF2aevLLWtCZkSNM9" target="_blank"
+                    rel="noopener noreferrer">Abrir en google maps</a>
+            </div>
+        </section>
 
     <!-- ----------------------------------------------------------------------------------------------------------------------- -->
 
     <footer class="footer" id="c">
         <div class="footer-content container">
             <div class="redes-sociales section-footer">
-                <h4>Redes Sociales</h4>
+                <h4>Contacto y Ayuda</h4>
                 <a href="https://www.instagram.com/rogerpizzapavia/" aria-label="Visita nuestro perfil de instagram"
                     target="_blank">
                     <img class="icono-insta" src="images/Instagram-icon.ico" alt="instagram">
@@ -246,7 +281,10 @@
                     <img class="icono-whatapp" src="images/whatsapp-icon.ico" alt="whatsapp">
                     <span>WhatsApp</span>
                 </a>
-
+                <a href="">
+                    <img class="icono-manual" src="images/manual.png" alt="img-manual-de-usuario">
+                    <span>Manual de Usuario</span>
+                </a>
             </div>
 
             <div class="footer-menu section-footer">
@@ -255,7 +293,7 @@
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="#productos">Productos</a></li>
                     <li><a href="#nosotros">Nosotros</a></li>
-                    <li><a href="pages/ubicacion.html">Ubicación</a></li>
+                    <li><a href="#ubicacion">Ubicación</a></li>
                 </ul>
             </div>
 
@@ -279,7 +317,6 @@
 
     </footer>
 
-    <!-- ----------------------------------------------------------------------------------------------------------------------- -->
 
 </body>
 
