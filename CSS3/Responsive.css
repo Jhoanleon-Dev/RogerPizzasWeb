@@ -1,0 +1,212 @@
+@media (max-width: 991px){
+
+   
+
+    .logo-menu{
+        display: block;
+        width: 30px;
+        height: auto;
+    }
+
+    .menu {
+        width: 100%;
+        height: 90px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 8px 16px;
+    }
+
+    .menu label{
+        left: 20px;
+        position: absolute;
+        display: block;
+        top: 20px;
+        z-index: 1;
+    }
+
+    .menu .navbar{
+        position: absolute;
+        top: 90px;
+        left: 0;
+        right: 0;
+        background-color: #FFA259;
+        display: none;
+    }
+
+    .menu .navbar ul li{
+        width: 100%;
+        padding: 10px;
+    }
+
+    .menu .navbar ul li a:hover{
+        color: #FFFFFF;
+    }
+
+    .Horas-lavorales h2{
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .Horario{
+        display: block;
+        width: fit-content;
+        margin: 0 auto;
+    }
+
+
+   #menu:checked ~ .navbar,
+   #menu:checked ~ .nav-container .navbar{
+    display: initial;
+   }
+
+    .semi-circulo-1{
+        display: none;
+    }
+
+    .header-content{
+        flex-direction: column;
+    }
+
+    .header-content h1{
+        margin-top: 40px;
+    }
+
+    .header-txt{
+        text-align: center;
+        width: 100%;
+        margin: 0 0 25px 0;
+    }
+
+    .header-txt h1{
+        font-size: 45px;
+        line-height: 55px;
+        margin-bottom: 20px;
+    }
+
+    .header-txt p{
+        margin-bottom: 20px;
+    }
+
+    .header-img{
+        width: 100%;
+        text-align: center;
+    }
+
+    .header-img img{
+        width: 100%;
+    }
+
+    .info{
+        padding: 30px;
+    }
+
+    .info-container{
+        padding: 24px;
+        flex-direction: column;
+    }
+
+    .nosotros-info {
+        flex-direction: column;
+    }
+
+    .semi-circulo-2{
+        display: none;
+    }
+
+    .info-content{
+        flex-direction: column;
+    }
+
+    .info-img{
+        width: 100%;
+        text-align: center;
+    }
+
+
+
+    .info-txt{
+        width: 100%;
+        text-align: center;
+    }
+
+    .productos{
+        padding: 30px;
+    }
+
+    .Box-container{
+        margin-top: 25px;
+        grid-template-columns: 1fr;
+    }
+
+    .imagen-menu{
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .nosotros-content {
+        flex-direction: column;
+    }
+
+    .nosotros-img {
+        width: 100%;
+        text-align: center;
+    }
+
+.nosotros-container {
+    padding: 80px 24px;
+}
+
+.nosotros-container .nosotros-txt {
+    margin-bottom: 0;
+
+}
+
+.nosotros-container .nosotros-txt>p {
+    padding-bottom: 0;
+}
+
+    .menu-txt{
+        width: 100%;
+        text-align: center;
+    }
+
+    .menu-img{
+        width: 100%;
+        text-align: center;
+    }
+
+    .menu-img img{
+        width: 300px;
+    }
+
+    .footer{
+        padding: 30px 15px;
+    }
+    
+
+    .footer-content{
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px 15px;
+        
+    }
+
+    .Instagram, .whatsapp{
+        width: 45%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Desarrolladores{
+        width: 100%;
+    }
+    
+}
+
+@media (min-width: 1280px) {
+    .container {
+        padding-inline: 64px;
+    }
+}
